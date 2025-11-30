@@ -232,4 +232,3 @@ public class OrdersAdapter extends RecyclerView.Adapter<OrdersAdapter.ViewHolder
         return null;
     }
 }
-
